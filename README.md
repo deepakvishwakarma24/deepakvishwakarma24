@@ -286,7 +286,16 @@ Machine Learning–based recommendation engine for personalized book suggestions
 - Ranked **Top 40 (Institutional Rank)** at **Dwarkadas J. Sanghvi College of Engineering** on **GeeksforGeeks**
 ---
 <div >
+  
+## 🏅 Open Source & Community Badges
 
+<div align="center">
+  <a href="https://cloud.layer5.io/user/8b860b5e-1ed5-472f-afdf-8c40c8612f10?tab=badges&badge=first-design" alt="First Design">
+    <img width="175px" height="252px" src="https://badges.layer5.io/assets/badges/first-design/first-design.png" alt="First Design" />
+  </a>
+  <br />
+  <sup><a href="https://badges.layer5.io">Layer5 — First Design (Design Pioneer)</a></sup>
+</div>
 
 ## 📊 GitHub Stats 📊
 
